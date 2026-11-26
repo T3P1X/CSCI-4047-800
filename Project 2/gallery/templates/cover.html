@@ -1,0 +1,30 @@
+{% set covers = {
+  "Grand Theft Auto": "gta",
+  "Grand Theft Auto 2": "gta2",
+  "Grand Theft Auto III": "iii",
+  "Grand Theft Auto: Vice City": "vice",
+  "Grand Theft Auto: San Andreas": "sa",
+  "Grand Theft Auto: Liberty City Stories": "lcs",
+  "Grand Theft Auto IV": "iv",
+  "Grand Theft Auto: Vice City Stories": "vcs",
+  "Grand Theft Auto IV: The Lost and Damned": "episodes",
+  "Grand Theft Auto: Chinatown Wars": "cw",
+  "Grand Theft Auto V": "v",
+  "Grand Theft Auto Online": "online",
+  "Grand Theft Auto VI": "vi",
+  "Grand Theft Auto IV: The Ballad of Gay Tony": "episodes"
+,
+  "Grand Theft Auto: London 1969": "london1969",
+  "Grand Theft Auto: London 1961": "london1961",
+  "Grand Theft Auto Advance": "advance",
+  "Grand Theft Auto: The Trilogy – The Definitive Edition": "trilogy"
+} %}
+{% set cover = covers.get(game.title) %}
+<figure class="game-cover">
+  {% if cover %}
+  <img src="/static/covers/{{ cover }}.png" alt="{{ 'Episodes from Liberty City collection cover' if cover == 'episodes' else game.title ~ ' cover' }}">
+  {% else %}
+  <div class="cover-placeholder">{{ game.title }}</div>
+  {% endif %}
+  <figcaption>{{ game.year }}{% if cover == 'episodes' %} · Episodes from Liberty City collection{% endif %}</figcaption>
+</figure>

@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Grand Theft Auto",
+    "year": 1997,
+    "setting": "Liberty City, San Andreas and Vice City",
+    "developer": "DMA Design",
+    "platforms": "PC, PlayStation",
+    "description": "The original top-down game takes players across three cities."
+  },
+  {
+    "title": "Grand Theft Auto: London 1969",
+    "year": 1999,
+    "setting": "London",
+    "developer": "Rockstar Canada",
+    "platforms": "PC, PlayStation",
+    "description": "The first mission pack moves the original game to 1960s London."
+  },
+  {
+    "title": "Grand Theft Auto: London 1961",
+    "year": 1999,
+    "setting": "London",
+    "developer": "Rockstar Canada",
+    "platforms": "PC",
+    "description": "This free prequel mission pack revisits London eight years earlier."
+  },
+  {
+    "title": "Grand Theft Auto 2",
+    "year": 1999,
+    "setting": "Anywhere City",
+    "developer": "DMA Design",
+    "platforms": "PC, PlayStation, Dreamcast, Game Boy Color",
+    "description": "Rival gangs compete for influence across three city districts."
+  },
+  {
+    "title": "Grand Theft Auto III",
+    "year": 2001,
+    "setting": "Liberty City",
+    "developer": "DMA Design",
+    "platforms": "PlayStation 2, Xbox, Windows",
+    "description": "Claude makes his way through Liberty City across three islands."
+  },
+  {
+    "title": "Grand Theft Auto: Vice City",
+    "year": 2002,
+    "setting": "Vice City",
+    "developer": "Rockstar North",
+    "platforms": "PlayStation 2, Xbox, Windows",
+    "description": "Tommy Vercetti arrives in Vice City in 1986."
+  },
+  {
+    "title": "Grand Theft Auto: San Andreas",
+    "year": 2004,
+    "setting": "San Andreas",
+    "developer": "Rockstar North",
+    "platforms": "PlayStation 2, Xbox, Windows",
+    "description": "Carl Johnson returns to Los Santos and reconnects with his family."
+  },
+  {
+    "title": "Grand Theft Auto Advance",
+    "year": 2004,
+    "setting": "Liberty City",
+    "developer": "Digital Eclipse",
+    "platforms": "Game Boy Advance",
+    "description": "Mike searches for answers in a handheld, top-down Liberty City adventure."
+  },
+  {
+    "title": "Grand Theft Auto: Liberty City Stories",
+    "year": 2005,
+    "setting": "Liberty City",
+    "developer": "Rockstar Leeds and Rockstar North",
+    "platforms": "PSP, PlayStation 2, iOS, Android",
+    "description": "Toni Cipriani returns to Liberty City in 1998."
+  },
+  {
+    "title": "Grand Theft Auto: Vice City Stories",
+    "year": 2006,
+    "setting": "Vice City",
+    "developer": "Rockstar Leeds and Rockstar North",
+    "platforms": "PSP, PlayStation 2",
+    "description": "Victor Vance navigates Vice City two years before Tommy Vercetti arrives."
+  },
+  {
+    "title": "Grand Theft Auto IV",
+    "year": 2008,
+    "setting": "Liberty City and Alderney",
+    "developer": "Rockstar North",
+    "platforms": "PlayStation 3, Xbox 360, Windows",
+    "description": "Niko Bellic joins his cousin Roman in Liberty City."
+  },
+  {
+    "title": "Grand Theft Auto IV: The Lost and Damned",
+    "year": 2009,
+    "setting": "Liberty City and Alderney",
+    "developer": "Rockstar North",
+    "platforms": "Xbox 360, PlayStation 3, Windows",
+    "description": "The first GTA IV episode follows biker Johnny Klebitz."
+  },
+  {
+    "title": "Grand Theft Auto: Chinatown Wars",
+    "year": 2009,
+    "setting": "Liberty City",
+    "developer": "Rockstar Leeds and Rockstar North",
+    "platforms": "Nintendo DS, PSP, iOS, Android",
+    "description": "Huang Lee arrives in Liberty City carrying a family heirloom."
+  },
+  {
+    "title": "Grand Theft Auto IV: The Ballad of Gay Tony",
+    "year": 2009,
+    "setting": "Liberty City and Alderney",
+    "developer": "Rockstar North",
+    "platforms": "Xbox 360, PlayStation 3, Windows",
+    "description": "The second GTA IV episode follows Luis Lopez through Liberty City's nightlife."
+  },
+  {
+    "title": "Grand Theft Auto V",
+    "year": 2013,
+    "setting": "Los Santos and Blaine County",
+    "developer": "Rockstar North",
+    "platforms": "PlayStation 3, Xbox 360, PlayStation 4, Xbox One, Windows, PlayStation 5, Xbox Series X/S",
+    "description": "Three playable protagonists share one interconnected story in Southern San Andreas."
+  },
+  {
+    "title": "Grand Theft Auto Online",
+    "year": 2013,
+    "setting": "Los Santos and Blaine County",
+    "developer": "Rockstar North",
+    "platforms": "PlayStation, Xbox, Windows",
+    "description": "The multiplayer game lets players build a career together in Southern San Andreas."
+  },
+  {
+    "title": "Grand Theft Auto: The Trilogy – The Definitive Edition",
+    "year": 2021,
+    "setting": "Liberty City, Vice City and San Andreas",
+    "developer": "Grove Street Games",
+    "platforms": "PlayStation, Xbox, Windows, Nintendo Switch, iOS, Android",
+    "description": "A remastered collection of GTA III, Vice City and San Andreas."
+  },
+  {
+    "title": "Grand Theft Auto VI",
+    "year": 2026,
+    "setting": "Vice City and Leonida",
+    "developer": "Rockstar Games",
+    "platforms": "PlayStation 5, Xbox Series X/S",
+    "description": "Jason and Lucia's story unfolds across the state of Leonida."
+  }
+]

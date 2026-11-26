@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Grand Theft Auto</h1>
+{% if games %}
+<section class="grid" aria-label="Game collection">
+{% for game in games %}
+  <article>
+    <a href="/games/{{ game.id }}">
+      {% include "cover.html" %}
+      <div class="caption"><h2>{{ game.title }}</h2><p>{{ game.developer }}</p></div>
+    </a>
+  </article>
+{% endfor %}
+</section>
+{% else %}
+<p>No games on this page.</p>
+{% endif %}
+{% if page_number > 1 or has_next %}
+<nav class="pagination" aria-label="Collection pages">
+  {% if page_number > 1 %}<a href="/?page_number={{ page_number - 1 }}">Previous</a>{% endif %}
+  {% if has_next %}<a href="/?page_number={{ page_number + 1 }}">Next</a>{% endif %}
+</nav>
+{% endif %}
+{% endblock %}
